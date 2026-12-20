@@ -4,7 +4,7 @@ A modern web application for downloading YouTube videos and audio using [yt-dlp]
 
 Paste a YouTube URL, pick **audio** or **video**, choose your quality, and download — all from a clean, dark-themed UI.
 
-![MIT License](https://img.shields.io/badge/license-MIT-green)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 ---
 
@@ -108,4 +108,4 @@ YT-DLP/
 
 ## License
 
-[MIT](LICENSE)
+[MITNC-1.0](LICENSE)
